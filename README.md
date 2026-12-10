@@ -14,5 +14,5 @@ remotes::install_github("EricBollingerResearch/sldb")
 Alternatively, install the local package from its source directory:
 
 ```r
-install.packages("../sldb", repos = NULL, type = "source")
+install.packages(".", repos = NULL, type = "source")
 ```
